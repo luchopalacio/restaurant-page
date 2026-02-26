@@ -1,0 +1,99 @@
+.contact-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.contact-container h2 {
+    font-size: 2rem;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    color: var(--soft-white);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.info-list, .schedule-box {
+    list-style: none;
+    text-align: center;
+    line-height: 2;
+    font-size: 1.1rem;
+    color: rgba(230, 241, 255, 0.8);
+}
+
+.info-list li {
+    margin-bottom: 10px;
+}
+
+.schedule-box p {
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form h3 {
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 5px;
+    color: var(--soft-white);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    border-bottom-color: var(--soft-white);
+}
+
+.contact-form textarea {
+    min-height: 100px;
+    resize: none;   /*evita que el el diseño se estire*/
+}
+
+.contact-form button {
+    margin-top: 10px;
+    background: transparent;
+    color: var(--soft-white);
+    border: 1px solid var(--soft-white);
+    padding: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.contact-form button:hover {
+    background: var(--soft-white);
+    color: var(--deep-blue);
+}
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}

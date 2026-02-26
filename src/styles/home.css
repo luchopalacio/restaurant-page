@@ -1,0 +1,99 @@
+.home-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.home-title {
+    font-size: 3.5rem;
+    color: var(--soft-white);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* Línea sutil debajo del título */
+    padding-bottom: 10px;
+}
+
+.main-photo {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    border-radius: 4px; /* Bordes menos redondeados para un look más serio */
+    margin: 50px 0;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.5s ease;
+}
+
+.main-photo:hover {
+    transform: scale(1.01); 
+}
+
+.home-page p {
+    font-size: 1.1rem;
+    color: var(--soft-white);
+    opacity: 0.8;
+    max-width: 550px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+
+
+.about-container {
+    text-align: center; 
+    margin: 50px 0;
+    background: rgba(255, 255, 255, 0.03); 
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 80px 40px;
+    width: 100%;
+}
+
+.about-container h2 {
+    color: var(--soft-white);
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    font-style: italic;
+}
+
+.about-container p {
+    font-style: normal;
+    font-size: 1.05rem;
+    line-height: 2;
+    letter-spacing: 0.5px;
+}
+
+.alt-menu-section {
+    margin-top: 40px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+.alt-menu-section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.7;
+    font-style: italic;
+}
+
+.alt-menu-section button {
+    background-color: transparent;
+    color: var(--soft-white);
+    padding: 12px 50px;
+    font-size: 1rem;
+    border: 1px solid var(--soft-white); /* Botón "Outline" elegante */
+    cursor: pointer;
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.alt-menu-section button:hover {
+    background-color: var(--soft-white);
+    color: var(--deep-blue);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}

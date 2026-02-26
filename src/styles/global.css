@@ -1,0 +1,115 @@
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--soft-white); 
+    -webkit-box-shadow: 0 0 0px 1000px var(--deep-blue) inset; 
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+:root {
+    --deep-blue: #0a192f;
+    --neon-cyan: #64ffda;
+    --soft-white: #e6f1ff;
+    --dark-slate: #183058;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--deep-blue);
+    color: var(--soft-white);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+    margin: 0;
+}
+
+h1 {
+    font-size: 3rem;
+    color: var(--soft-white);
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: var(--dark-slate);
+    color: var(--soft-white);
+    border-top: 1px solid rgba(230, 241, 255, 0.2); 
+}
+
+/* NAV */ 
+nav {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 10px 50px; 
+    background-color: var(--dark-slate);
+}
+
+#nav-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--soft-white);
+    margin: 0; 
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+nav button {
+    background: transparent;
+    color: var(--soft-white);
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.4s;
+    border-radius: 4px;
+    width: 180px;
+    font-size: 25px;
+    border: none; 
+    border-radius: 0%;
+}
+
+nav button:hover {
+    box-shadow: 0 4px 0 0 var(--soft-white);
+}
+
+nav button.active {
+    box-shadow: 0 4px 0 0 var(--soft-white);
+    opacity: 1; 
+    font-weight: bold;
+}
+
+#content {
+    margin-top: 20px;
+    flex: 1; 
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
