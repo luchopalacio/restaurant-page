@@ -2,6 +2,10 @@
 
 A dynamic restaurant website built with **Webpack**, **vanilla JavaScript**, **HTML** and **CSS** featuring a modern undersea-themed design.
 
+## Live Demo
+
+[View Live Demo](https://luchopalacio.github.io/restaurant-page/) (hosted in GitHub Pages)
+
 ## Overview
 
 This project is part of the ['The Odin Project'](https://www.theodinproject.com) curriculum, specifically from the Restaurant Page [assignment](https://www.theodinproject.com/lessons/node-path-javascript-restaurant-page). It demonstrates fundamental web development concepts including DOM manipulation, modular JavaScript architecture, and responsive design.
