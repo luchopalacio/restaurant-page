@@ -48,6 +48,7 @@ npm run build
 ``` 
 ## Current Project Structure
 
+```
 restaurant-page/
 ├── src/
 │   ├── images/          # Image assets (WebP)
@@ -58,6 +59,7 @@ restaurant-page/
 │   └── template.html    # Base HTML template for Webpack
 ├── webpack.config.cjs   # Bundler configuration
 └── package.json         # Dependencies and scripts
+```
 
 ## Future Enhancements
 
