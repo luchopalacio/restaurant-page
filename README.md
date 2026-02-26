@@ -1,6 +1,6 @@
 # Nemo Restaurant Page
 
-A dynamic restaurant website built with **Webpack**, **vanilla JavaScript**, **HTML** and **CSS** featuring a modern undersea-themed design.
+A dynamic restaurant website built with **Webpack**, **vanilla JavaScript**, **HTML** and **CSS** featuring an undersea-themed design.
 
 ## Live Demo
 
